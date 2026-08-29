@@ -5,21 +5,21 @@
 class Lazyterra < Formula
   desc "A TUI for Terragrunt"
   homepage "https://github.com/NikitaForGit/LazyTerra"
-  version "1.0.0"
+  version "1.1.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/NikitaForGit/LazyTerra/releases/download/v1.0.0/lazyterra_1.0.0_darwin_amd64.tar.gz"
-      sha256 "7469dde931e3fd3c95d2284dd5e7b5a56e9eb4e15e4f902e70370a2c5e4be15c"
+      url "https://github.com/NikitaForGit/LazyTerra/releases/download/v1.1.0/lazyterra_1.1.0_darwin_amd64.tar.gz"
+      sha256 "9deaa06d0b76de287dd90fda5ab5321bb3921457adfa23c1f2880023c5ea91f7"
 
       define_method(:install) do
         bin.install "lazyterra"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/NikitaForGit/LazyTerra/releases/download/v1.0.0/lazyterra_1.0.0_darwin_arm64.tar.gz"
-      sha256 "2b5db7e50561a9b4c3f068ea2344347c6025555ee171f78a4ec2417c23b1ec50"
+      url "https://github.com/NikitaForGit/LazyTerra/releases/download/v1.1.0/lazyterra_1.1.0_darwin_arm64.tar.gz"
+      sha256 "dc88ce510744801fd490a8ae3028b3cf9a726edb2f7f0762a0c25758143602df"
 
       define_method(:install) do
         bin.install "lazyterra"
@@ -29,15 +29,15 @@ class Lazyterra < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/NikitaForGit/LazyTerra/releases/download/v1.0.0/lazyterra_1.0.0_linux_amd64.tar.gz"
-      sha256 "a735a7b41d6b8a0f5c2f37e8ddaed4a3fc652e260e2aff79bc573f50ed1c0fb0"
+      url "https://github.com/NikitaForGit/LazyTerra/releases/download/v1.1.0/lazyterra_1.1.0_linux_amd64.tar.gz"
+      sha256 "df46bb94b7851fa48db4063ce9be45afdf79954efe145c7996b0deb40862748f"
       define_method(:install) do
         bin.install "lazyterra"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/NikitaForGit/LazyTerra/releases/download/v1.0.0/lazyterra_1.0.0_linux_arm64.tar.gz"
-      sha256 "b9271fdda8b8876c3b553f67f34e5e27da491b9feef9e7434a4830f908817e70"
+      url "https://github.com/NikitaForGit/LazyTerra/releases/download/v1.1.0/lazyterra_1.1.0_linux_arm64.tar.gz"
+      sha256 "eff8e6ffafa373f16a1020026fe085b96c545526a945ca189ff46acdfe4b460f"
       define_method(:install) do
         bin.install "lazyterra"
       end
